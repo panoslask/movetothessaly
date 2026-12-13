@@ -1,0 +1,3 @@
+# Hidden while testing. Replace with "Allow: /" (or delete this file) when you go public.
+User-agent: *
+Disallow: /
