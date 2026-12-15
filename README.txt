@@ -1,15 +1,11 @@
-MOVE TO THESSALY: ΟΔΗΓΙΕΣ ΑΝΕΒΑΣΜΑΤΟΣ
+MOVE TO THESSALY: ΑΡΧΕΙΑ ΤΟΥ SITE
 
-  index.html       αγγλική σελίδα (movetothessaly.com/)
-  el/index.html    ελληνική σελίδα (movetothessaly.com/el/)
-  img/             οι φωτογραφίες της σελίδας (WebP, για γρήγορο φόρτωμα)
-  guides/          οι έξι οδηγοί σε PDF (ελληνικά και αγγλικά)
-  favicon.svg      εικονίδιο καρτέλας
-  robots.txt       κρύβει το site από το Google όσο το δοκιμάζετε
+Ανεβάστε ΟΛΑ τα περιεχόμενα αυτού του φακέλου στη ρίζα του repository στο GitHub
+(με όλους τους φακέλους). Μη σβήσετε το αρχείο CNAME που υπάρχει στο repository.
 
-Ανεβάστε ΟΛΟΚΛΗΡΟ τον φάκελο στη ρίζα του hosting (στο GitHub: στη ρίζα του repository).
-Αντικαθιστά πλήρως την προηγούμενη έκδοση. Ο παλιός φάκελος fonts/ δεν χρειάζεται πια.
-
-ΟΤΑΝ ΕΙΣΤΕ ΕΤΟΙΜΟΙ ΝΑ ΔΗΜΟΣΙΟΠΟΙΗΘΕΙ:
-  1. Σβήστε τη γραμμή <meta name="robots" content="noindex, nofollow"> από τα δύο index.html.
-  2. Σβήστε το robots.txt (ή αλλάξτε το σε "User-agent: *" και "Allow: /").
+Κάθε σελίδα είναι πλέον ξεχωριστός φάκελος με ένα index.html, π.χ.
+  buy/index.html            movetothessaly.com/buy/
+  el/agora/index.html       movetothessaly.com/el/agora/
+  pelion/index.html         movetothessaly.com/pelion/
+img/ φωτογραφίες, guides/ οδηγοί PDF, og.jpg εικόνα για κοινοποιήσεις,
+sitemap.xml για το Google Search Console, 404.html σελίδα "δεν βρέθηκε".
